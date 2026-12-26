@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROTVINE | Dark Botanical Luxury & Apparel</title>
+  <!-- Luxury Editorial & Geometric Fonts -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Film Grain & Custom Cursor Aura -->
+  <div class="grain-overlay"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Navigation -->
+  <header class="navbar reveal-nav">
+    <a href="#" class="brand-logo">ROTVINE</a>
+    <nav class="nav-links">
+      <a href="#archive">Archive</a>
+      <a href="#atelier">Atelier</a>
+      <a href="#drops" class="nav-cta">Shop Drop</a>
+    </nav>
+  </header>
+
+  <!-- Full-Screen Animated Hero -->
+  <section class="hero">
+    <canvas id="emberCanvas"></canvas>
+    <div class="hero-vignette"></div>
+
+    <div class="hero-content">
+      <p class="hero-kicker">
+        <span class="reveal-line">EST. 87 &mdash; DARK BOTANICAL ATELIER</span>
+      </p>
+      <h1 class="hero-title">
+        <span class="reveal-line delay-1">BLOOD &amp;</span>
+        <span class="reveal-line delay-2 text-gold">THORN</span>
+      </h1>
+      <p class="hero-sub">
+        <span class="reveal-line delay-3">
+          Limited-run wearable art, ink illustrations, and gothic luxury crafted from the undergrowth.
+        </span>
+      </p>
+      <div class="hero-actions reveal-fade delay-4">
+        <a href="#drops" class="btn-luxury">
+          <span>Enter The Collection</span>
+          <div class="btn-sheen"></div>
+        </a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator reveal-fade delay-4">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Showcase Grid with 3D Tilt & Gold Sheen -->
+  <section id="drops" class="showcase">
+    <div class="section-header">
+      <span class="section-tag">SEASON 01 // LIMITED EDITION</span>
+      <h2>CURATED ARTIFACTS</h2>
+    </div>
+
+    <div class="card-grid">
+      <article class="luxury-card tilt-card">
+        <div class="card-sheen"></div>
+        <div class="card-badge">01 / INK</div>
+        <div class="card-art art-crimson">
+          <span class="art-placeholder">ARTWORK PREVIEW</span>
+        </div>
+        <div class="card-info">
+          <h3>Crimson Nightshade Print</h3>
+          <p>Archival gold-foil &amp; deep oxblood giclée on 310gsm cotton rag.</p>
+          <span class="card-price">$85</span>
+        </div>
+      </article>
+
+      <article class="luxury-card tilt-card">
+        <div class="card-sheen"></div>
+        <div class="card-badge">02 / APPAREL</div>
+        <div class="card-art art-obsidian">
+          <span class="art-placeholder">APPAREL PREVIEW</span>
+        </div>
+        <div class="card-info">
+          <h3>Serpent Vine Heavyweight Hoodie</h3>
+          <p>480gsm obsidian French terry with distressed metallic gold embroidery.</p>
+          <span class="card-price">$140</span>
+        </div>
+      </article>
+
+      <article class="luxury-card tilt-card">
+        <div class="card-sheen"></div>
+        <div class="card-badge">03 / OBJECT</div>
+        <div class="card-art art-gold">
+          <span class="art-placeholder">STUDIO PIECE</span>
+        </div>
+        <div class="card-info">
+          <h3>Gilded Thorn Enamel &amp; Brass</h3>
+          <p>Hand-cast antique brass relic with deep crimson enamel inlay.</p>
+          <span class="card-price">$55</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
